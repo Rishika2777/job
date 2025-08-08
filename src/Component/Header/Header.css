@@ -1,0 +1,137 @@
+/* Header Container */
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1.4rem 5rem;
+  background-color: #f5f5f5;
+  position: relative;
+  z-index: 1000;
+}
+
+/* Logo */
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #333;
+}
+
+/* Toggle Icon Button */
+.menu-toggle {
+  display: none;
+  background: none;
+  border: none;
+  font-size: 1.8rem;
+  cursor: pointer;
+  color: #333;
+  z-index: 1001; /* Keep on top */
+}
+
+/* Navigation Base */
+.nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex: 1;
+  gap: 2rem;
+}
+
+/* Navigation Links */
+.nav-links {
+  display: flex;
+  gap: 2rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  flex: 1;
+  justify-content: center;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+  transition: color 0.2s ease-in-out;
+}
+
+.nav-links a:hover {
+  color: #007bff;
+}
+
+/* Buttons */
+.nav-buttons {
+  display: flex;
+  gap: 1rem;
+}
+
+.sign-in{
+    background-color: none;
+    border:1px solid #D47837;
+    color:#D47837;
+    outline:none;  
+     border-radius: 22px;
+  cursor: pointer;   
+    padding: 0.5rem 1rem;
+     transition: background-color 0.3s ease;
+
+}
+.nav-buttons .post-job{
+     padding: 0.5rem 1rem;
+  border: none;
+  background-color: #D47837;
+  color: white;
+  border-radius: 22px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+.nav-buttons .sign-in:hover {
+  background-color: #D47837;
+  color:white;
+}
+.nav-buttons .post-job:hover {
+  background-color:none !important;
+      border:1px solid #D47837;
+
+
+}
+
+/* ----------------- Responsive ----------------- */
+@media (max-width: 768px) {
+  .menu-toggle {
+    display: block;
+  }
+
+  .nav {
+    flex-direction: column;
+    align-items: flex-start;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background-color: #fff;
+    padding: 1rem 2rem;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    display: none;
+  }
+
+  .nav.open {
+    display: flex;
+  }
+
+  .nav-links {
+    flex-direction: column;
+    gap: 1rem;
+    width: 100%;
+  }
+
+  .nav-buttons {
+    flex-direction: column;
+    gap: 0.75rem;
+    margin-top: 1rem;
+    width: 100%;
+  }
+
+  .nav-buttons button {
+    width: 100%;
+  }
+}

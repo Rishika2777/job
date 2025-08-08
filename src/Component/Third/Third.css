@@ -1,0 +1,239 @@
+/* --------------------------- main ----------------- */
+
+/* .main-container{
+       background-color: bisque;
+       width: 100%;
+       height: 100vh;
+
+} */
+/* ==== LAYOUT WRAPPER =================================================== */
+.register-wrapper {
+  display: flex;
+  min-height: calc(100vh - 72px); /* leave space if Header is 72 px */
+  overflow: hidden;
+  font-family: "Inter", sans-serif;
+}
+
+/* ==== LEFT SIDEBAR ===================================================== */
+.sidebar {
+  position: relative;
+  z-index: 1;
+  flex: 0 0 26%;
+  background: #131d3d;          
+  display: flex;
+  align-items: flex-start;
+  padding: 2rem 2.5rem;
+  color: #fff;
+  border-top-right-radius: 5rem;
+  border-bottom-right-radius: 5rem;
+}
+
+.brand img {
+  width: 150px;                   
+}
+
+.circle{
+    position: absolute;
+    bottom:-2%;
+    left: -25%;
+    border-radius: 50%;
+    opacity: 0.2;
+    width:300px;
+    height: 280px;
+    border: 22px solid white;
+    background-color: none;
+}
+.circle_two{
+     position: absolute;
+     left:60%;
+    top: -11%;
+    border-radius: 50%;
+    opacity: 0.2;
+    width:220px;
+    height: 220px;
+    border: 20px solid white;
+    background-color: none;
+}
+/* ==== RIGHT CONTENT AREA ============================================== */
+.content-area {
+  flex: 1;
+  position: relative;
+  z-index: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+background: linear-gradient(to bottom, #ffffff, #DFDFDF);
+  overflow: hidden;
+}
+
+/* Decorative circles --------------------------------------------------- */
+.bubbles-bg::before,
+.bubbles-bg::after {
+  content: "";
+  position: absolute;
+  border-radius: 50%;
+  background-color: none;
+  border: 22px solid white;
+}
+
+.bubbles-bg::before {
+  width: 290px;
+  height: 290px;
+  top: -80px;
+  right: -160px;
+border: 22px solid #ebebeb;
+
+}
+
+.bubbles-bg::after {
+  width: 320px;
+  height: 320px;
+  bottom: -190px;
+  left: -80px;
+
+}
+
+/* ==== CARD ============================================================ */
+/* === Card === */
+.card {
+    position: absolute;
+    left: -4%;
+  width: 760px;
+  max-width: 95%;
+  background: #fff;
+  border-radius: 10px;
+  padding: 2rem;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.08);
+  z-index: 1;
+}
+
+/* === Card Header === */
+.card-header {
+  margin-bottom: 1.5rem;
+}
+
+.card-header h2 {
+  font-size: 1.6rem;
+  margin: 0;
+  color: #333;
+}
+
+.subtitle {
+  margin-top: 0.5rem;
+  font-size: 0.9rem;
+  color: #666;
+}
+
+.subtitle a {
+  color: #ff6600;
+  text-decoration: none;
+}
+
+/* === Card Body: Form + Image === */
+.card-body {
+  display: flex;
+  gap: 2rem;
+  align-items: flex-start;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+/* === Form Section === */
+.form-section {
+  flex: 1;
+  min-width: 280px;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+
+label span {
+  font-size: 0.85rem;
+  color: #444;
+  margin-bottom: 4px;
+  display: block;
+}
+
+input {
+  width: 100%;
+  padding: 0.65rem 0.9rem;
+  border: 1px solid #dcdcdc;
+  border-radius: 6px;
+  font-size: 0.95rem;
+}
+
+input:focus {
+  border-color: #ff6600;
+  outline: none;
+  box-shadow: 0 0 0 2px rgba(255, 102, 0, 0.2);
+}
+
+.buttons{
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+}
+.cta-btn {
+        text-decoration: none;
+
+  margin-top: 0.25rem;
+  padding: 0.75rem 1.2rem;
+  background: #ff6600;
+  color: #fff;
+  border: none;
+  border-radius: 25px;
+  font-size: 1rem;
+  cursor: pointer;
+  width: 170px;
+  float: right;
+  transition: background 0.25s;
+}
+
+.cta-btn:hover {
+  background: #e65a00;
+}
+
+/* Legal Text */
+.legal {
+  margin-top: 1rem;
+  font-size: 0.9rem;
+  line-height: 1.4;
+  color: #777;
+}
+
+.legal a {
+  color: #ff6600;
+  text-decoration: none;
+}
+
+/* === Image Section === */
+.image-section {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 220px;
+}
+
+.vector-image {
+  max-width: 100%;
+  height: auto;
+}
+
+/* === Responsive === */
+@media (max-width: 768px) {
+  .card-body {
+    flex-direction: column;
+  }
+
+  .image-section {
+    margin-top: 1.5rem;
+  }
+
+  .vector-image {
+    max-width: 90%;
+  }
+}
